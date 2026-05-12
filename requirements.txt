@@ -1,0 +1,13 @@
+numpy
+opencv-python
+onnxruntime
+onnx
+Pillow
+torch
+torchvision
+matplotlib
+scikit-learn
+nuitka
+pyinstaller
+ordered-set
+zstandard
